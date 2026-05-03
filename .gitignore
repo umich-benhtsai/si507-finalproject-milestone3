@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environment
+venv/
+env/
+
+# pyvis JS files (regenerated automatically when not using CDN)
+lib/
+
+# Cached API responses (auto-rebuilt by NpmClient on demand)
+data/cache/
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
+.claude/
